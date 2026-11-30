@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black">
+
+    <!-- 原生播放器（ExoPlayer）容器，代码里动态加 PlayerView -->
+    <FrameLayout
+        android:id="@+id/nativePlayerHost"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- 首次缓冲/重连时的提示，出画后隐藏；文字在代码里按频道设置 -->
+    <TextView
+        android:id="@+id/tvNativeHint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:textColor="#B4B4C4"
+        android:textSize="16sp" />
+</FrameLayout>

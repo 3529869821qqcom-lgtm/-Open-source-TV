@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 频道卡片背景：普通态 / 遥控器焦点态（焦点时加一圈奶白描边） -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:drawable="@drawable/bg_channel_card_focus"
+        android:state_focused="true" />
+    <item android:drawable="@drawable/bg_channel_card_normal" />
+</selector>

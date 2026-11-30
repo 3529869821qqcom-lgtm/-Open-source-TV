@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 页面底色：深棕黑渐变，电视暗环境不刺眼，橙色卡片和侧边栏更突出 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="270"
+        android:startColor="#FF20160D"
+        android:endColor="#FF0E0905" />
+</shape>

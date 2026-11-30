@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    主界面启动窗口背景：和启动页同一张图铺满。
+    冷启动时 Activity 首帧还没画出来，先显示这张图，
+    从启动页切过来不会闪白屏，等列表画好再无缝盖上去。
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/splash_bg" />
+        </shape>
+    </item>
+    <item>
+        <bitmap
+            android:gravity="fill"
+            android:src="@drawable/splash" />
+    </item>
+</layer-list>

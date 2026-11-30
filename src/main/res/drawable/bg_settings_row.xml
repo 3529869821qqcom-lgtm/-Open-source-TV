@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 设置项整行：遥控器焦点 / 选中态由 View 的 focused、selected 状态自动切换 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:drawable="@drawable/bg_settings_row_sel_focus"
+        android:state_focused="true"
+        android:state_selected="true" />
+    <item
+        android:drawable="@drawable/bg_settings_row_focus"
+        android:state_focused="true" />
+    <item
+        android:drawable="@drawable/bg_settings_row_sel"
+        android:state_selected="true" />
+    <item android:drawable="@drawable/bg_settings_row_normal" />
+</selector>

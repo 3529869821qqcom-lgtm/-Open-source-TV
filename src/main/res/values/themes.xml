@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MyVideo" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <!-- 启动窗口背景用启动图：Activity 首帧出来前不会闪白屏 -->
+        <item name="android:windowBackground">@drawable/bg_window_start</item>
+    </style>
+
+    <style name="Theme.MyVideo" parent="Base.Theme.MyVideo" />
+
+    <!-- 启动页：全屏、无标题栏，窗口背景直接用启动图，避免启动瞬间黑屏/白屏 -->
+    <style name="Theme.MyVideo.Splash" parent="android:Theme.NoTitleBar.Fullscreen">
+        <item name="android:windowBackground">@drawable/splash</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+</resources>

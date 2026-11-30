@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 设置项整行：遥控器焦点态，橙色描边 + 提亮 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#33FF8A2B" />
+    <corners android:radius="18dp" />
+    <stroke
+        android:width="2dp"
+        android:color="#FFFF9A45" />
+</shape>

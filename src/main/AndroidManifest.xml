@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- 目标电视是 Android 4.3（API 18）：媒体库声明的最低版本更高，
+         这里显式放行以便在 4.3 上安装；播放链路的兼容性在代码里另行处理 -->
+    <uses-sdk tools:overrideLibrary="androidx.media3.ui,androidx.media3.exoplayer,androidx.media3.exoplayer.hls,androidx.media3.common,androidx.media3.datasource,androidx.media3.decoder,androidx.media3.container,androidx.media3.extractor,androidx.media3.database,androidx.media" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <!-- 开机自启 -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <!-- 台标缓存 / 页面缓存需要写外置存储；4.3 上是安装期权限，新系统不再申请 -->
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="18" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="18" />
+    <!-- Crosswalk 是 Chromium 53 全量内核，运行内存需求比系统 WebView 高 -->
+    <application
+        android:name=".MyVideoApp"
+        android:largeHeap="true"
+        android:usesCleartextTraffic="true"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyVideo">
+        <!-- 启动页：先显示启动图，再进主界面 -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.MyVideo.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout">
+        </activity>
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MyVideo" />
+
+        <!-- CCTV-1 原生播放页：本地代理解密 + ExoPlayer，不经过 WebView/MSE -->
+        <activity
+            android:name=".NativeLiveActivity"
+            android:exported="true"
+            android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout"
+            android:theme="@style/Theme.MyVideo" />
+
+        <!-- 获取 usid 的独立页面：跑在单独进程，WebView 数据目录隔离 -->
+        <activity
+            android:name=".UsidProbeActivity"
+            android:exported="false"
+            android:process=":usidprobe"
+            android:theme="@style/Theme.MyVideo" />
+
+        <!-- 开机自启：部分盒子还需在系统设置里放开本 App 的自启动权限 -->
+        <receiver
+            android:name=".BootReceiver"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+            </intent-filter>
+        </receiver>
+    </application>
+
+</manifest>
