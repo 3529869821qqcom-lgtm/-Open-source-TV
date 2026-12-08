@@ -1,4 +1,9 @@
 # 开源TV【神哥开发】
+## 下载
+
+**右侧 Releases 直接下载最新 APK：**
+
+[![Download APK](https://img.shields.io/badge/下载-最新版本-2ea44f?style=for-the-badge&logo=android)](https://github.com/3529869821qqcom-lgtm/-Open-source-TV/releases)
 
 > 老人方便看直播的电视直播 TV —— 打开即播，遥控器一键换台。
 
@@ -48,12 +53,6 @@
 - 金鹰卡通
 
 更多卫视持续开发中。
-
-## 下载
-
-**右侧 Releases 直接下载最新 APK：**
-
-[![Download APK](https://img.shields.io/badge/下载-最新版本-2ea44f?style=for-the-badge&logo=android)](https://github.com/3529869821qqcom-lgtm/-Open-source-TV/releases)
 
 ## 兼容性
 
