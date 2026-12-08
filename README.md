@@ -1,6 +1,7 @@
 # 开源TV【神哥开发】
 
 > 老人方便看直播的电视直播 TV —— 打开即播，遥控器一键换台。
+> 没有采用webview方案，4.3系统太卡了，直接用播放器了
 
 [![Android](https://img.shields.io/badge/Android-4.3%2B-3DDC84?logo=android&logoColor=white)](#兼容性)
 [![ABI](https://img.shields.io/badge/ABI-armeabi--v7a-555)](#兼容性)
