@@ -4,6 +4,8 @@
 
 > 没有采用webview方案，4.3系统太卡了，直接用播放器了
 
+> 后续你们系统有问题可以问我
+
 [![Android](https://img.shields.io/badge/Android-4.3%2B-3DDC84?logo=android&logoColor=white)](#兼容性)
 [![ABI](https://img.shields.io/badge/ABI-armeabi--v7a-555)](#兼容性)
 [![License](https://img.shields.io/badge/License-仅供学习交流-blue)](#免责声明)
