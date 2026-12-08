@@ -49,7 +49,7 @@
 
 **右侧 Releases 直接下载最新 APK：**
 
-[![Download APK](https://img.shields.io/badge/下载-最新版本-2ea44f?style=for-the-badge&logo=android)](https://github.com/<你的用户名>/<仓库名>/releases/latest)
+[![Download APK](https://img.shields.io/badge/下载-最新版本-2ea44f?style=for-the-badge&logo=android)](https://github.com/3529869821qqcom-lgtm/-Open-source-TV/releases)
 
 ## 兼容性
 
@@ -74,7 +74,7 @@
 
 ## 反馈与共建
 
-- 遇到无法播放的频道、闪退或黑屏，请提 [Issue](https://github.com/<你的用户名>/<仓库名>/issues)
+- 遇到无法播放的频道、闪退或黑屏，请提 [Issue](https://github.com/3529869821qqcom-lgtm/-Open-source-TV/issues)
 - 欢迎一起补充更多卫视与优化播放源，把这件事做得更好
 
 ## 捐赠
