@@ -1,23 +1,24 @@
-> 逆向出来了但是我看ai说要负法律转播直播源
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/378b022c-4288-4669-b50e-022fdc7315e1" />
-<img width="300" alt="081439380ef07511ab9a71ff80775adc" src="https://github.com/user-attachments/assets/c495db27-b403-4cd5-b833-d82f15b37639" />
-<img width="300" alt="2e92e2c9741739de557a6e6e1fe3a60f" src="https://github.com/user-attachments/assets/1b62da48-bc04-4e3b-a8f1-7226f079a3eb" />
-<img width="300" alt="16a2600bbb1888cd26b24902489eef53" src="https://github.com/user-attachments/assets/2edc628e-444e-4c9b-b770-057228e8d8dc" />
+## 下载>有问题入群（650198543）
+>电视直播
 
+>百度网盘: https://pan.baidu.com/s/12I0SQCE-3a6dniVbjLVWTA?pwd=6666
 
-> 不敢放出来
+>夸克网盘: https://pan.quark.cn/s/e79e36c29702?pwd=HeZJ
+
 <img width="300" alt="15ffeb4a1cecfb0cffd9d7207f4ce765" src="https://github.com/user-attachments/assets/b707e793-4480-46e7-8d12-9b520331373f" />
 <img width="300" alt="898823b1a7cd9eedd82843e339c0e0dd" src="https://github.com/user-attachments/assets/8c90fe69-d511-4c59-abdb-f4f891f92c63" />
 <img width="300" alt="e60734cbfb9763cdc11a4a085c5c30cc" src="https://github.com/user-attachments/assets/342c2799-7990-4172-a0e8-6c68e1293de6" />
 <img width="300" alt="84fa602426b7092b7fa5b272dc937b9f" src="https://github.com/user-attachments/assets/5c209662-cbb5-4e61-9346-dae4cb5bf2a8" />
-<img width="300" alt="6b53b0c56c4aadc310b0c9fa1e992fc0" src="https://github.com/user-attachments/assets/d0accf5e-3812-416d-970f-6c98b0e4d2cb" />
+<img width="300"alt="b13e525d745332f69ee09ea46645c1ef" src="https://github.com/user-attachments/assets/db413750-fc4e-47e4-b34a-4470bc27b11c" />
+<img width="300" alt="82a0b79b4622dbb9cc0820eb0953f0bb" src="https://github.com/user-attachments/assets/ab26e977-7888-46a1-9591-05b7351abb12" />
+<img width="300"  alt="ea22560ace2ac9bf19691f78dcac6742" src="https://github.com/user-attachments/assets/531738bc-551a-4ef1-a8a2-12a93771830c" />
+<img width="300"  alt="eceefef4cc87f2b5a8561ddd62e9e1ca" src="https://github.com/user-attachments/assets/29d3ce15-4ac4-4430-807e-f90e616ca079" />
+<img width="300" alt="059af117e71f3ab673f60224e902d135" src="https://github.com/user-attachments/assets/8fefed83-225c-4829-901b-4aec6cb6ea6c" />
+<img width="300"  alt="4db5fca8c3265be7821b33cbffbf78c0" src="https://github.com/user-attachments/assets/863b7917-7d23-41b3-88ab-981a2d4fbb8d" />
+<img width="300"  alt="82fdb99c399af88270091a764f1a5b52" src="https://github.com/user-attachments/assets/159eb447-0aca-4323-a625-5e2a24bc3e1d" />
 
 # 开源TV【神哥开发】
-## 下载
 
-**右侧 Releases 直接下载最新 APK：**
-
-[![Download APK](https://img.shields.io/badge/下载-最新版本-2ea44f?style=for-the-badge&logo=android)](https://github.com/3529869821qqcom-lgtm/-Open-source-TV/releases)
 
 > 老人方便看直播的电视直播 TV —— 打开即播，遥控器一键换台。
 
